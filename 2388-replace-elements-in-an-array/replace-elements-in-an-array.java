@@ -9,7 +9,6 @@ class Solution {
             int oldValue = op[0];
             int newValue = op[1];
             int index = hash.get(oldValue);
-            hash.remove(oldValue);
             nums[index] = newValue;
             hash.put(newValue, index);
         }
